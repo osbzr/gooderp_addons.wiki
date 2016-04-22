@@ -1,3 +1,3 @@
 Welcome to the gooderp_addons wiki!
 
-[[user_book|用户手册]]
+[[用户手册|user_book]]
